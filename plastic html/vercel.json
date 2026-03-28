@@ -1,0 +1,13 @@
+{
+  "rewrites": [
+    { "source": "/nearLocation", "destination": "/nearLocation.html" },
+    { "source": "/vehicleStatus", "destination": "/vehicleStatus.html" },
+    { "source": "/yourLocation", "destination": "/yourLocation.html" },
+    { "source": "/redeemPoints", "destination": "/redeemPoints.html" },
+    { "source": "/plasticPicture", "destination": "/plasticPicture.html" },
+    { "source": "/buyPoints", "destination": "/buyPoints.html" },
+    { "source": "/jobs", "destination": "/jobs.html" },
+    { "source": "/history", "destination": "/history.html" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
